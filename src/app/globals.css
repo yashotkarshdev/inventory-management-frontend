@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 :root {
   --background: #ffffff;
@@ -23,4 +23,21 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+} */
+
+@import "tailwindcss";
+
+/* Sab kuch saaf rakhein taaki Tailwind ki classes sahi se kaam karein */
+:root {
+  --background: #f8fafc; /* Halka grey background dashboard ke liye */
+  --foreground: #0f172a;
 }
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+}
+
+/* Dark mode override ko hata diya gaya hai taaki colors fix rahein */

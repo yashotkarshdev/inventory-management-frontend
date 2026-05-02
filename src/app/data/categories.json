@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "cat1",
+    "name": "Clothing",
+    "createdAt": "2026-04-21T10:00:00Z"
+  },
+  {
+    "_id": "cat2",
+    "name": "Electronics",
+    "createdAt": "2026-04-21T10:00:00Z"
+  }
+]
